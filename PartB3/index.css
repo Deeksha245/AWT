@@ -1,0 +1,32 @@
+body {
+  background: lightgray;
+  font-family: Arial;
+  text-align: center;
+}
+
+.box-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.display-card {
+  background: white;
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+p {
+  color: green;
+  font-weight: bold;
+}
