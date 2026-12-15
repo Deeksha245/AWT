@@ -1,0 +1,22 @@
+body {
+  background: lightgray;
+  font-family: Arial;
+  text-align: center;
+}
+
+.card {
+  background: rgb(120, 110, 80);
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+select {
+  width: 80%;
+  padding: 8px;
+}
+
+h3 {
+  color: rgb(24, 176, 223);
+}
