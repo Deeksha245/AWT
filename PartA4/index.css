@@ -1,13 +1,13 @@
-
 body {
-  background: lightgray;
+  background-color: lightgray;
   font-family: Arial;
 }
 
 .card {
-  background: white;
   width: 300px;
   margin: 100px auto;
   padding: 20px;
+  background-color: white;
   text-align: center;
+  border-radius: 8px;
 }
