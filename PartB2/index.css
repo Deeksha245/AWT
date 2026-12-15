@@ -1,0 +1,28 @@
+body {
+  background: lightgray;
+  font-family: Arial;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+h3 {
+  color: green;
+  margin-top: 20px;
+}
