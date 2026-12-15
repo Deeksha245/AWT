@@ -1,27 +1,18 @@
-
-import TextField from "@mui/material/TextField";
-import Button from "@mui/material/Button";
+import { TextField, Button } from '@mui/material';
 
 function App() {
   function greet() {
-    let first = document.getElementById("first").value;
-    let last = document.getElementById("last").value;
-    alert("Hello " + first + " " + last + "!");
+    let f = document.getElementById("first").value;
+    let l = document.getElementById("last").value;
+    alert("Hello " + f + " " + l + "!");
   }
 
   return (
-    <div className="card">
+    <div className="Card">
       <h2>Greeting Form</h2>
-
-      <TextField id="first" label="First Name" />
-      <br /><br />
-
-      <TextField id="last" label="Last Name" />
-      <br /><br />
-
-      <Button variant="contained" onClick={greet}>
-        Greet Me
-      </Button>
+      <TextField id="first" label="First Name" /><br /><br />
+      <TextField id="last" label="Last Name" /><br /><br />
+      <Button variant="contained" onClick={greet}>Greet Me</Button>
     </div>
   );
 }
