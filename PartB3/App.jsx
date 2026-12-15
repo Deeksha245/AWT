@@ -6,9 +6,9 @@ function App() {
   const [selected, setSelected] = useState("");
 
   const jokes = [
-    { title: "Joke 1", setup: "Why was the math book sad?", punchline: "It had too many problems." },
-    { title: "Joke 2", setup: "What do you call fake spaghetti?", punchline: "An impasta!" },
-    { title: "Joke 3", setup: "Why do coders love dark mode?", punchline: "Light attracts bugs!" }
+    ["Joke 1", "Why was the math book sad?", "It had too many problems."],
+    ["Joke 2", "What do you call fake spaghetti?", "An impasta!"],
+    ["Joke 3", "Why do coders love dark mode?", "Light attracts bugs!"]
   ];
 
   return (
@@ -16,13 +16,13 @@ function App() {
       <h2>Click a Box to View Joke</h2>
 
       {jokes.map((j) => (
-        <Joke key={j.title} title={j.title} onClick={() => setSelected(j)} />
+        <Joke key={j[0]} title={j[0]} onClick={() => setSelected(j)} />
       ))}
 
       {selected && (
         <div className="card">
-          <h3>{selected.setup}</h3>
-          <p>{selected.punchline}</p>
+          <h3>{selected[1]}</h3>
+          <p>{selected[2]}</p>
         </div>
       )}
     </div>
