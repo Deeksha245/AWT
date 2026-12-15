@@ -1,13 +1,9 @@
-function Dropdown({ options, onSelect }) {
+function Dropdown(props) {
   return (
-    <select onChange={(e) => onSelect(e.target.value)} defaultValue="">
-      <option value="" disabled>
-        Select a country
-      </option>
-      {options.map((country) => (
-        <option key={country} value={country}>
-          {country}
-        </option>
+    <select onChange={(e) => props.onSelect(e.target.value)}>
+      <option>Select a country</option>
+      {props.options.map((item) => (
+        <option key={item}>{item}</option>
       ))}
     </select>
   );
